@@ -1,36 +1,8 @@
-# Design Reference Catalog
+# Optional visual references
 
-Use this catalog after project context and taste exploration.
-This file routes references; it does not decide taste by itself.
+Use this index when a specific design decision needs a precedent. These are historical interpretations of websites. The current project's assets and constraints take precedence.
 
-## Routing Workflow
-
-1. Read the real project context first.
-2. Write a taste readout using `taste/taste_exploration.md`.
-3. Decide what the UI needs more of: trust, clarity, density, warmth, precision, restraint, expressiveness, conversion, or operational speed.
-4. Use the category descriptions below to shortlist 1 to 3 visual families.
-5. Attach candidate references to taste directions. Do not make the reference brand the user's main choice.
-6. Before opening detailed references, state why each candidate may help and how it may hurt.
-7. Open only references supporting the confirmed taste direction.
-7. Extract transferable visual language and adapt it to the product instead of copying brand specifics literally.
-
-## Reference Risk Rules
-
-- Do not route to dark precision just because the task is a dashboard.
-- Do not route to automotive references just because the product domain mentions cars.
-- Do not route to warm editorial just because the product needs trust.
-- Do not route to creative tools just because the user asks for "more designed".
-- If the existing UI already has the right product tone, prefer references that refine craft rather than replace identity.
-- Always include a "stay closer to existing product style" route when the current UI has a strong product cue.
-
-## Quick routing
-
-- Calm archive/search tool: start with `references/designs/productivity _ saas/notion.md` or `references/designs/productivity _ saas/mintlify.md`; preserve the existing product identity if it is already credible.
-- Data decision dashboard: compare light analytical workspace, structured data organization, and dark precision before choosing. Consider `airtable.md`, `sentry.md`, `posthog.md`, `linear.md`, or `stripe.md` based on readability needs.
-- Warm editorial AI UI: start with `references/designs/ai_llm_platforms/claude.md`, then compare with `references/designs/productivity _ saas/notion.md` if product utility matters more than atmosphere.
-- Dark precision workspace: use `references/designs/productivity _ saas/linear.md` only when dark mode improves focus and data readability; compare with `vercel.md` or `sentry.md`.
-- Bright creative tool marketing page: start with `references/designs/design _ creative tools/figma.md`, `framer.md`, or `webflow.md`.
-- Enterprise documentation or devtools surface: start with `references/designs/backend, database _ devops/hashicorp.md`, `clickhouse.md`, `mongodb.md`, or `references/designs/productivity _ saas/mintlify.md`.
+Start with a question about layout, type, color, image treatment or interaction. Open the relevant study under `designs/<section name>/<filename>`, relative to this catalog. For example, [Wired](designs/media%20_%20consumer%20tech/wired.md) illustrates editorial density and [Airtable](designs/design%20_%20creative%20tools/airtable.md) illustrates color in a structured interface. Translate the useful relationship into the product's own visual language and check it in the render.
 
 ## ai_llm_platforms
 
@@ -162,13 +134,3 @@ Read this category when you need luxury product launches, high-contrast storytel
 - `lamborghini.md`: black-and-gold theatrical aggression
 - `renault.md`: vivid aurora gradients with sharp modern framing
 - `tesla.md`: radical subtraction and cinematic photography
-
-## Selection rule
-
-Prefer the smallest useful design reference set:
-
-- one design reference when the direction is obvious
-- two design references when you need to balance mood and product utility
-- three design references when you are intentionally exploring alternatives
-
-If design references conflict, prioritize the existing project stack, product constraints, and user intent over the source reference.

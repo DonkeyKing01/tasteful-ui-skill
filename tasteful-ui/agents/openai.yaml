@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tasteful UI"
+  short_description: "Explore art direction and refine real interfaces"
+  default_prompt: "Use $tasteful-ui to give this interface a distinct visual direction and refine it against desktop and mobile previews."
